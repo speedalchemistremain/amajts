@@ -1,0 +1,22 @@
+<Solution>
+  <Project Path="src/GoldEngine.Core/GoldEngine.Core.csproj" />
+  <Project Path="src/GoldEngine.MarketData/GoldEngine.MarketData.csproj" />
+  <Project Path="src/GoldEngine.Backtesting/GoldEngine.Backtesting.csproj" />
+  <Project Path="src/GoldEngine.Fimathe/GoldEngine.Fimathe.csproj" />
+  <Project Path="src/GoldEngine.Costurada/GoldEngine.Costurada.csproj" />
+  <Project Path="src/GoldEngine.Strategy/GoldEngine.Strategy.csproj" />
+  <Project Path="src/GoldEngine.Risk/GoldEngine.Risk.csproj" />
+  <Project Path="src/GoldEngine.Execution/GoldEngine.Execution.csproj" />
+  <Project Path="src/GoldEngine.LiveExecution/GoldEngine.LiveExecution.csproj" />
+  <Project Path="src/GoldEngine.Tools.DemoTrade/GoldEngine.Tools.DemoTrade.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/GoldEngine.Tools.Backtest/GoldEngine.Tools.Backtest.csproj" />
+    <Project Path="src/GoldEngine.Tools.TickExport/GoldEngine.Tools.TickExport.csproj" />
+  </Folder>
+  <Project Path="src/GoldEngine.Accounting/GoldEngine.Accounting.csproj" />
+  <Project Path="src/GoldEngine.PositionManager/GoldEngine.PositionManager.csproj" />
+  <Project Path="src/GoldEngine.Session/GoldEngine.Session.csproj" />
+  <Project Path="src/GoldEngine.MT5/GoldEngine.MT5.csproj" />
+  <Project Path="src/GoldEngine.Dashboard/GoldEngine.Dashboard.csproj" />
+  <Project Path="tests/GoldEngine.Tests/GoldEngine.Tests.csproj" />
+</Solution>

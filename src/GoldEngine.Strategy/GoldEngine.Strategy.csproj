@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../GoldEngine.Core/GoldEngine.Core.csproj" />
+    <ProjectReference Include="../GoldEngine.Fimathe/GoldEngine.Fimathe.csproj" />
+    <ProjectReference Include="../GoldEngine.Costurada/GoldEngine.Costurada.csproj" />
+    <ProjectReference Include="../GoldEngine.Risk/GoldEngine.Risk.csproj" />
+  </ItemGroup>
+</Project>

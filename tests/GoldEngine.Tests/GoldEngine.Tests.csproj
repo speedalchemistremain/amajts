@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/GoldEngine.Core/GoldEngine.Core.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.MarketData/GoldEngine.MarketData.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Backtesting/GoldEngine.Backtesting.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Fimathe/GoldEngine.Fimathe.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Risk/GoldEngine.Risk.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Execution/GoldEngine.Execution.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Accounting/GoldEngine.Accounting.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Costurada/GoldEngine.Costurada.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.PositionManager/GoldEngine.PositionManager.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Strategy/GoldEngine.Strategy.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.MT5/GoldEngine.MT5.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Session/GoldEngine.Session.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Dashboard/GoldEngine.Dashboard.csproj" />
+    <ProjectReference Include="..\..\src\GoldEngine.Tools.TickExport\GoldEngine.Tools.TickExport.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Tools.Backtest/GoldEngine.Tools.Backtest.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.LiveExecution/GoldEngine.LiveExecution.csproj" />
+    <ProjectReference Include="../../src/GoldEngine.Tools.DemoTrade/GoldEngine.Tools.DemoTrade.csproj" />
+  </ItemGroup>
+</Project>

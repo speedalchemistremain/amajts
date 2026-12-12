@@ -1,0 +1,28 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# .NET
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+secrets.json
+*.pfx
+*.key
+
+# Trading data and local logs
+/data/
+/logs/
+*.csv
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc

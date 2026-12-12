@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>GoldEngine.Tools.TickExport</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../GoldEngine.MarketData/GoldEngine.MarketData.csproj" />
+    <ProjectReference Include="../GoldEngine.MT5/GoldEngine.MT5.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>GoldEngine.Tools.DemoTrade</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../GoldEngine.LiveExecution/GoldEngine.LiveExecution.csproj" />
+  </ItemGroup>
+</Project>

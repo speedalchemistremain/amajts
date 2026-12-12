@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>GoldEngine.Tools.Backtest</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../GoldEngine.Backtesting/GoldEngine.Backtesting.csproj" />
+    <ProjectReference Include="../GoldEngine.MarketData/GoldEngine.MarketData.csproj" />
+  </ItemGroup>
+</Project>
